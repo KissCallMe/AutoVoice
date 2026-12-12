@@ -31,7 +31,7 @@ Ativar, inclusive pela bandeja, procura Game\League of Legends.exe e LeagueClien
 
 Os caminhos automáticos são verificados novamente a cada ativação. Aplicativos adicionados manualmente continuam autorizados até a remoção. Para usar somente a lista manual, desmarque Detectar LoL ao ativar. Remover uma entrada detectada também desmarca a opção e mantém a outra entrada na lista manual. Se não houver destino disponível nem caminho salvo, a seleção manual será aberta. Use Procurar .exe se necessário. O modo Teste continua restrito ao receptor.
 
-A ativação não abre o jogo nem altera suas configurações. A tecla só é enviada quando uma janela permitida tem foco. A seleção da janela não garante que o jogo aceite a entrada ou disponibilize o canal de voz no lobby.
+A ativação não abre o jogo nem altera suas configurações. A tecla só é enviada quando uma janela permitida tem foco.
 
 ## Apoio voluntário
 
@@ -57,7 +57,7 @@ Durante a ativação, o AutoVoice usa SetWindowsHookExW para distinguir a tecla 
 
 O áudio passa por buffers em memória. Não há gravação permanente. O Windows pode exibir o indicador de uso do microfone enquanto o painel estiver aberto. Ao ativar, um segundo processo AutoVoice monitora somente a recuperação da tecla. O receptor de teste é outro processo e mostra os eventos recebidos na sua própria janela.
 
-SendInput depende de foco, nível de integridade e aceitação pelo destino. Um envio aceito pelo Windows não confirma que o aplicativo recebeu ou utilizou o evento. Programas elevados, jogos com entrada direta, proteções e políticas de terceiros podem ignorá-lo. Respeite bloqueios. Não há garantia de autorização pela Riot, compatibilidade com League of Legends ou segurança perante o Vanguard. Não houve teste em jogo. Verifique as regras aplicáveis antes de usar.
+SendInput depende de foco, nível de integridade e aceitação pelo destino. Um envio aceito pelo Windows não confirma que o aplicativo recebeu ou utilizou o evento. Programas elevados, jogos com entrada direta, proteções e políticas de terceiros podem ignorá-lo. Respeite bloqueios. Não há garantia de autorização pela Riot, compatibilidade com League of Legends ou segurança perante o Vanguard. Verifique as regras aplicáveis antes de usar.
 
 A detecção precisa de amostras de voz. A primeira sílaba pode ser cortada. O AutoVoice não recupera áudio anterior ao pressionamento nem controla o atraso do chat. A troca de foco pode coincidir com a emissão de um evento. Evite pressionar fisicamente a mesma tecla. Em falha de liberação, pare a transmissão, pressione e solte a tecla manualmente no ambiente seguro. O processo de proteção não cobre encerramento simultâneo de todos os processos, falha do sistema ou bloqueio de entrada pelo Windows.
 
@@ -94,13 +94,13 @@ At launch AutoVoice checks GitHub for stable releases. You can disable this in S
 - Smart uses Silero VAD. Higher sensitivity accepts weaker speech. Volume mode uses a dBFS threshold with 5 dB hysteresis and may trigger on noise. Open mic continuously holds the key while allowed and audio is healthy. Disabled blocks input. Local test uses VAD only with the independent receiver. Start with 32 ms confirmation and 500 ms release. Increase confirmation up to 320 ms to reduce false triggers. Increase release toward 2,000 ms for longer pauses. Minimum release is 100 ms. The low-frequency filter cannot remove other voices. Headphones help.
 - Keep the emergency shortcut available or change its function key in settings. Broad access applies only to the current session. It can type into documents, chats and passwords. Even an allowed app may contain text fields. Disable before typing. Holding the physical key takes priority. Ctrl, Alt or the Windows key pauses output. A helper process attempts release after a stall. If necessary, stop and manually press and release the key in a safe window.
 - The activation state and broad permission are never restored. Local preferences live beside the executable. To reset them, quit and rename preferencias.json. Turn off optional Windows startup before moving the folder. Startup uses the current user's Run key.
-- Windows 10/11 x64, tested on Windows 11. Audio is processed in memory without recording. WASAPI, local input hooks and SendInput depend on Windows permissions and focus. Low-volume speech can lose its first syllable. Focus changes can race input. Simultaneous process failures, OS failures or blocked events may prevent recovery. Elevated apps and games may ignore events. Respect restrictions. No gameplay testing, Riot endorsement or Vanguard compatibility guarantee.
+- Windows 10/11 x64, tested on Windows 11. Audio is processed in memory without recording. WASAPI, local input hooks and SendInput depend on Windows permissions and focus. Low-volume speech can lose its first syllable. Focus changes can race input. Simultaneous process failures, OS failures or blocked events may prevent recovery. Elevated apps and games may ignore events. Respect restrictions. Riot does not endorse this project. Compatibility with Vanguard is not guaranteed.
 
 ## Automatic LoL detection
 
 Enable from the main window or tray looks for Game\League of Legends.exe and LeagueClientUx.exe in the same installation. A partial installation enables only the file found. After moving the game, disable and enable again. Review Allowed apps in Settings and hover over a name for the full path. Automatic paths are checked on every enable. Manually added paths remain until removed.
 
-Clear Detect LoL on enable to use the manual list only. Removing an automatically detected entry also turns detection off and keeps the remaining entry in the manual list. If no targets are found or saved, choose an app or browse for its .exe. Test mode stays restricted to the receiver. Detection does not start or modify the game, guarantee accepted input or ensure a voice channel is available in the lobby.
+Clear Detect LoL on enable to use the manual list only. Removing an automatically detected entry also turns detection off and keeps the remaining entry in the manual list. If no targets are found or saved, choose an app or browse for its .exe. Test mode stays restricted to the receiver. Detection does not start or modify the game.
 
 ## Optional support
 

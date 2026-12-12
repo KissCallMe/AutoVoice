@@ -56,7 +56,6 @@ O áudio fica na memória do computador. A consulta envia uma requisição de re
 ## Problemas conhecidos e Vanguard
 
 - O AutoVoice é um projeto independente, sem vínculo ou aprovação da Riot Games. **Não há garantia de compatibilidade com League of Legends ou Vanguard, nem de ausência de penalidades.** Consulte as regras aplicáveis. Se o destino bloquear a entrada, respeite o bloqueio.
-- A localização dos executáveis foi testada. O uso em partida e a comunicação por voz no lobby não foram validados. O AutoVoice não cria canais de voz e depende dos recursos que o jogo disponibiliza.
 - Aplicativos elevados ou com entrada própria podem ignorar o envio. O detector pode perder o início de uma fala baixa ou reconhecer vozes nos alto-falantes.
 - Se o jogo não for localizado, abra **Configurações → Aplicativos autorizados** e use a seleção manual. Se não houver sinal, confira a permissão de microfone do Windows.
 

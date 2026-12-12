@@ -56,7 +56,6 @@ Audio stays in memory. The update request contacts GitHub without uploading audi
 ## Known issues and Vanguard
 
 - AutoVoice is independent of Riot Games and has no endorsement. **Compatibility with League of Legends or Vanguard and freedom from penalties cannot be guaranteed.** Follow the applicable rules and respect any input restrictions.
-- Executable discovery was tested. Gameplay and voice transmission in the lobby were not verified. AutoVoice cannot create a voice channel or enable features unavailable in the game.
 - Elevated apps and games may ignore simulated input. Soft speech may lose its first syllable. Voices from speakers may trigger detection.
 - If detection misses your installation, open **Settings → Allowed apps** and select the executable manually. If the microphone has no signal, check Windows permissions.
 

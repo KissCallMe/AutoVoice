@@ -16,6 +16,10 @@ Os ensaios de detecção dos dois executáveis do LoL e de seleção manual fora
 - O teste baixou o instalador público pelo caminho usado pelo aplicativo. O arquivo coincidiu com o SHA-256 da compilação local. Execute os testes de atualização com o argumento adicional `live` e o hash esperado como segundo argumento para repetir a consulta enquanto esta versão for a mais recente.
 - O instalador 1.3.0 foi executado em diretório isolado. Os 300 arquivos conferiram com o manifesto. O atalho do menu Iniciar apontou para o destino correto. A desinstalação removeu o registro e o atalho de teste, mantendo um atalho preexistente da Área de Trabalho. A cópia interativa das preferências não foi exercitada no modo silencioso.
 
+## Teste de uso no League of Legends
+
+Em 12/12/2026, o responsável pelo projeto relatou que testou o AutoVoice durante uma partida e no chat de voz do lobby. O aplicativo funcionou nos dois casos. Esse relato é independente dos testes automatizados com o receptor local.
+
 ## Limites
 
-Sem teste em partida, validação do Vanguard, máquina com Windows 10 ou teste bancário. A detecção pode ultrapassar 100 ms em fala baixa, além do atraso próprio do chat. O foco não identifica campos de texto. Consulte [o guia](docs/GUIDE.md) e [como reproduzir os testes](CONTRIBUTING.md).
+Não foram realizados testes de compatibilidade com o Vanguard, testes no Windows 10 ou transações bancárias. A detecção pode ultrapassar 100 ms em fala baixa, além do atraso próprio do chat. O foco não identifica campos de texto. Consulte [o guia](docs/GUIDE.md) e [como reproduzir os testes](CONTRIBUTING.md).
