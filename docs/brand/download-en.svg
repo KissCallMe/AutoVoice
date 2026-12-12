@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 66" width="540" height="66">
+ <title>Download AutoVoice for free</title>
+ <defs><linearGradient id="bg" x2="1" y2="0.25"><stop stop-color="#6335cc"/><stop offset="1" stop-color="#8045dd"/></linearGradient></defs>
+ <rect x="1" y="1" width="538" height="64" rx="32" fill="url(#bg)" stroke="#a77bf6"/>
+ <path d="M107 21v16m-7-7 7 7 7-7m-18 8v5h22v-5" stroke="white" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="289" y="40.5" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="white">Download AutoVoice for free</text>
+</svg>

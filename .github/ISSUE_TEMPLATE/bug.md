@@ -1,15 +1,15 @@
 ---
 name: Problema / Bug report
-about: Algo não funcionou como esperado / Something did not work
+about: Algo nÃ£o funcionou como esperado / Something did not work
 title: "[Bug] "
 labels: bug
 ---
 
 **O que aconteceu? / What happened?**
 
-**Como reproduzir / Steps to reproduce**
+**O que você esperava? / Expected behavior**
 
-**Resultado esperado / Expected behavior**
+**Como reproduzir / Steps to reproduce**
 
 **Ambiente / Environment**
 - AutoVoice:
@@ -19,3 +19,6 @@ labels: bug
 
 Remova nomes pessoais, caminhos, credenciais e conversas de qualquer captura.
 Remove personal names, paths, credentials and conversations from screenshots.
+
+Para falhas de segurança, use o [canal privado](https://github.com/KissCallMe/AutoVoice/security/advisories/new).
+For security issues, use [private reporting](https://github.com/KissCallMe/AutoVoice/security/advisories/new).

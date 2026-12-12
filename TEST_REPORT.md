@@ -1,3 +1,21 @@
+# AutoVoice 1.3.1 · 12/12/2026
+
+## Português
+
+- Windows 11 Pro x64. A interface passou em 56 verificações com os dois idiomas. A barra vertical teve largura total de 14 unidades WPF. A passagem de página, a chegada ao último ajuste e o retorno ao topo foram verificados nos dois idiomas.
+- O GIF mostra o painel WPF da 1.3.0 em modo de teste com uma amostra pública do Silero no lugar do microfone. O receptor independente registrou três pares de pressão e liberação de F24. A animação contém 68 quadros e nenhum áudio.
+- Os três anexos da versão 1.3.0 foram baixados e comparados com os hashes locais. Ao recompilar a tag, 296 arquivos coincidiram byte a byte, incluindo os binários. O guia e três textos de licença coincidiram após normalizar quebras de linha e espaços finais. Essa comparação não demonstra reprodutibilidade do empacotador do instalador.
+- Na versão 1.3.1, os 300 arquivos do ZIP foram comparados com a pasta de publicação. O fluxo [Windows build and tests](https://github.com/KissCallMe/AutoVoice/actions/workflows/build.yml) compila o aplicativo e executa a suíte offline de atualização. Testes visuais e do receptor são locais.
+
+## English
+
+- Windows 11 Pro x64. The interface passed 56 checks across both languages. The vertical scrollbar measured 14 WPF units. Page down, reaching the last setting and returning to the top worked in both languages.
+- The GIF shows the 1.3.0 WPF window in test mode using a public Silero speech sample instead of microphone input. The independent receiver logged three F24 down/up pairs. The animation has 68 frames and no audio.
+- All three 1.3.0 assets matched the local checksums. Rebuilding the tag produced 296 identical files including all binaries. The guide and three license files matched after normalizing line endings and trailing whitespace. This does not prove a reproducible installer build.
+- All 300 files in the 1.3.1 ZIP matched the publish directory. Windows CI builds the app and runs the offline update suite. Visual and receiver checks run locally.
+
+---
+
 # Validação pública · AutoVoice 1.3.0
 
 ## Windows 11 x64

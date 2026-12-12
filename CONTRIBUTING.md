@@ -34,9 +34,9 @@ Adjust the ISCC path. Pass `-CRT` with the x64 Microsoft.VC143.CRT directory if 
 
 ## Publicar uma atualização · Publish an update
 
-1. Atualize `Version` em `src/AutoVoice.csproj` e a versão do guia. Use três números, por exemplo `1.3.1`. Revise e envie as mudanças para o GitHub.
+1. Atualize `Version` em `src/AutoVoice.csproj` e a versão do guia. Use três números, por exemplo `1.3.2`. Revise e envie as mudanças para o GitHub.
 2. Rode os testes e o comando de empacotamento acima. Confira o instalador, o ZIP e os dois hashes.
-3. Em **Releases → Draft a new release**, selecione o commit revisado e use uma tag como `v1.3.1`. Anexe `AutoVoice-Setup-1.3.1-x64.exe`, `AutoVoice-1.3.1-win-x64.zip` e `AutoVoice-1.3.1-SHA256.txt`. Mantenha os nomes gerados pelo script.
+3. Em **Releases → Draft a new release**, selecione o commit revisado e use uma tag como `v1.3.2`. Anexe `AutoVoice-Setup-1.3.2-x64.exe`, `AutoVoice-1.3.2-win-x64.zip` e `AutoVoice-1.3.2-SHA256.txt`. Mantenha os nomes gerados pelo script.
 4. Publique como versão estável mais recente. A consulta ocorre na próxima abertura de cada aplicativo com a opção habilitada. Um commit isolado não oferece atualização. O [link permanente](https://github.com/KissCallMe/AutoVoice/releases/latest) permanece igual.
 
 Set a three-part version in the project, update the guide, test and package. Publish a stable release tagged `vX.Y.Z` with the generated installer, portable ZIP and checksum file. Mark it as latest. Clients check on startup. The updater uses the [GitHub Releases API](https://docs.github.com/en/rest/releases/releases#get-the-latest-release), the exact versioned installer name and GitHub's SHA-256 digest. This integrity check depends on the security of the publishing account. Forks should change the repository constant in `src/Updates.cs`, the installer identity and the donation settings before distributing a build.

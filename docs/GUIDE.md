@@ -1,4 +1,4 @@
-# AutoVoice 1.3.0 • Windows x64
+# AutoVoice 1.3.1 • Windows x64
 
 Português (Brasil) · English below
 
@@ -6,7 +6,7 @@ Gratuito. O AutoVoice detecta sua voz localmente e mantém uma tecla de comunica
 
 ## Instalação e atualizações
 
-Baixe a versão mais recente em https://github.com/KissCallMe/AutoVoice/releases/latest. Feche o AutoVoice antes de instalar. O instalador inclui o menu Iniciar e oferece um atalho na Área de Trabalho. O ZIP é opcional e independente. Na primeira instalação, o assistente pode importar as preferências da pasta AutoVoice na Área de Trabalho, se encontradas. Desinstale pelas Configurações do Windows. O arquivo de preferências permanece para uma reinstalação.
+Baixe a versão mais recente em https://github.com/KissCallMe/AutoVoice/releases/latest. Feche o AutoVoice antes de instalar. O instalador não tem assinatura de editor. Compare seu SHA-256 com o arquivo da mesma Release antes de executar. Se houver divergência, não instale. O instalador inclui o menu Iniciar e oferece um atalho na Área de Trabalho. O ZIP é opcional e independente. Na primeira instalação, o assistente pode importar as preferências da pasta AutoVoice na Área de Trabalho, se encontradas. Desinstale pelas Configurações do Windows. O arquivo de preferências permanece para uma reinstalação.
 
 Ao abrir, o AutoVoice consulta a versão estável mais recente no GitHub. A consulta é opcional na engrenagem e não transmite som ou preferências. Sem internet, use normalmente. Quando aparecer Atualizar, confirme para baixar e verificar o instalador antes de abri-lo. A versão portátil continua separada. Para permanecer portátil, extraia o novo ZIP preservando preferencias.json.
 
@@ -51,7 +51,7 @@ O coração abre Apoie o projeto. A tela prioriza Pix em português e PayPal em 
 
 ## Compatibilidade e diagnóstico
 
-Projetado para Windows 10 e 11 x64 com WASAPI compartilhado. Testado no Windows 11 Pro. Em caso de falha, confira a permissão de microfone para aplicativos da área de trabalho e se outro programa usa o dispositivo em modo exclusivo. Atualize a lista e selecione o dispositivo novamente. Após falha, o aplicativo tenta reabrir a captura e exige nova ativação. Se o padrão do Windows mudar, atualize a lista para reabrir o padrão.
+Testado no Windows 11 Pro x64 com WASAPI compartilhado. Windows 10 não foi testado. Em caso de falha, confira a permissão de microfone para aplicativos da área de trabalho e se outro programa usa o dispositivo em modo exclusivo. Atualize a lista e selecione o dispositivo novamente. Após falha, o aplicativo tenta reabrir a captura e exige nova ativação. Se o padrão do Windows mudar, atualize a lista para reabrir o padrão.
 
 Durante a ativação, o AutoVoice usa SetWindowsHookExW para distinguir a tecla ou o botão físico configurado dos eventos simulados. A verificação ocorre no processo do AutoVoice, sem injetar DLL, bloquear ou registrar a digitação. Ao segurar a mesma tecla, você assume o controle até soltá-la. Ctrl, Alt ou a tecla Windows pausam a emissão para evitar atalhos involuntários. Se o controlador parar de responder com a tecla pressionada, o processo auxiliar tenta soltá-la após cerca de 1,5 segundo. Em caso de erro, confira o estado da tecla antes de reativar.
 
@@ -68,13 +68,13 @@ Fontes em src, verificações em tests, documentos e publicação em docs. Consu
 
 ---
 
-# English • AutoVoice 1.3.0
+# English • AutoVoice 1.3.1
 
 AutoVoice holds a push-to-talk key when you speak and releases it after a pause. Use it only in apps where simulated input is allowed.
 
 ## Installation and updates
 
-Visit https://github.com/KissCallMe/AutoVoice/releases/latest. Quit AutoVoice and run setup for a Start menu entry and an optional desktop shortcut. You can import portable settings from the AutoVoice folder on your desktop if detected. Uninstall through Windows Settings. Your preferences remain for reinstallation.
+Visit https://github.com/KissCallMe/AutoVoice/releases/latest. The installer has no publisher signature. Compare its SHA-256 with the checksum file from the same release before running it. Stop if they differ. Quit AutoVoice and run setup for a Start menu entry and an optional desktop shortcut. You can import portable settings from the AutoVoice folder on your desktop if detected. Uninstall through Windows Settings. Your preferences remain for reinstallation.
 
 At launch AutoVoice checks GitHub for stable releases. You can disable this in Settings. No audio or preferences are uploaded. Detection works offline. Confirm the update to download, verify and start setup. To stay portable, extract the new ZIP and keep preferencias.json.
 
@@ -94,7 +94,7 @@ At launch AutoVoice checks GitHub for stable releases. You can disable this in S
 - Smart uses Silero VAD. Higher sensitivity accepts weaker speech. Volume mode uses a dBFS threshold with 5 dB hysteresis and may trigger on noise. Open mic continuously holds the key while allowed and audio is healthy. Disabled blocks input. Local test uses VAD only with the independent receiver. Start with 32 ms confirmation and 500 ms release. Increase confirmation up to 320 ms to reduce false triggers. Increase release toward 2,000 ms for longer pauses. Minimum release is 100 ms. The low-frequency filter cannot remove other voices. Headphones help.
 - Keep the emergency shortcut available or change its function key in settings. Broad access applies only to the current session. It can type into documents, chats and passwords. Even an allowed app may contain text fields. Disable before typing. Holding the physical key takes priority. Ctrl, Alt or the Windows key pauses output. A helper process attempts release after a stall. If necessary, stop and manually press and release the key in a safe window.
 - The activation state and broad permission are never restored. Local preferences live beside the executable. To reset them, quit and rename preferencias.json. Turn off optional Windows startup before moving the folder. Startup uses the current user's Run key.
-- Windows 10/11 x64, tested on Windows 11. Audio is processed in memory without recording. WASAPI, local input hooks and SendInput depend on Windows permissions and focus. Low-volume speech can lose its first syllable. Focus changes can race input. Simultaneous process failures, OS failures or blocked events may prevent recovery. Elevated apps and games may ignore events. Respect restrictions. Riot does not endorse this project. Compatibility with Vanguard is not guaranteed.
+- Tested on Windows 11 Pro x64. Windows 10 is untested. Audio is processed in memory without recording. WASAPI, local input hooks and SendInput depend on Windows permissions and focus. Low-volume speech can lose its first syllable. Focus changes can race input. Simultaneous process failures, OS failures or blocked events may prevent recovery. Elevated apps and games may ignore events. Respect restrictions. Riot does not endorse this project. Compatibility with Vanguard is not guaranteed.
 
 ## Automatic LoL detection
 

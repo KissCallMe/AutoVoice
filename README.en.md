@@ -1,18 +1,40 @@
 <div align="center">
 
+<img src="docs/brand/voice.svg" width="58" alt="" />
+
 # AutoVoice
 
-**Automatic push-to-talk for League of Legends and other Windows apps**
+**Automatic push-to-talk for League of Legends**
 
-[**Download AutoVoice for Windows x64**](https://github.com/KissCallMe/AutoVoice/releases/latest) · [Português do Brasil](README.md) · [Full guide](docs/GUIDE.md#english--autovoice-130) · [Issues](https://github.com/KissCallMe/AutoVoice/issues) · [Support via PayPal or Pix](docs/SUPPORT.md)
+Free · Open source · Offline voice detection
 
-<img src="docs/screenshots/en-US-home.png" width="335" alt="AutoVoice with X selected as the push-to-talk key" />&nbsp;&nbsp;<img src="docs/screenshots/en-US-options.png" width="335" alt="Microphone settings and LoL detection" />
+[![Release](https://img.shields.io/github/v/release/KissCallMe/AutoVoice?color=8054db&label=release)](https://github.com/KissCallMe/AutoVoice/releases/latest)
+[![MIT](https://img.shields.io/badge/license-MIT-239865)](LICENSE)
+![Windows x64](https://img.shields.io/badge/Windows-x64-2773be)
+[![Downloads](https://img.shields.io/github/downloads/KissCallMe/AutoVoice/total?color=8054db)](https://github.com/KissCallMe/AutoVoice/releases)
+[![Build](https://github.com/KissCallMe/AutoVoice/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/KissCallMe/AutoVoice/actions/workflows/build.yml)
+
+<a href="https://github.com/KissCallMe/AutoVoice/releases/latest"><img src="docs/brand/download-en.svg" width="475" alt="Download AutoVoice for free" /></a>
+
+[Português (BR)](README.md) · [English (US)](README.en.md) · [YouTube](https://youtu.be/3XtlnLSC_ss) · [Pix & PayPal](docs/SUPPORT.md)
 
 </div>
 
-AutoVoice detects speech on your computer. It holds your voice chat key while you speak and releases it after you pause. You can keep both hands on the controls.
+---
 
-Free and open source. Choose English or Brazilian Portuguese. Speech detection works offline without an account or an audio recording.
+Talk to your team without holding a key. AutoVoice detects speech on your PC, holds your push-to-talk key while you speak and releases it when you pause.
+
+<div align="center">
+
+<img src="docs/screenshots/autovoice.gif" width="325" alt="AutoVoice detects speech, holds F24 and releases the key after a pause" />
+
+<sub>Local test with a speech sample. The green labels show voice detection and the held key in Portuguese.</sub>
+
+</div>
+
+## Official video
+
+[▶ Watch the official AutoVoice video on YouTube](https://youtu.be/3XtlnLSC_ss)
 
 ## Install
 
@@ -22,7 +44,23 @@ Free and open source. Choose English or Brazilian Portuguese. Speech detection w
 
 For portable use, download **AutoVoice-…-win-x64.zip**, extract the entire archive to a writable folder and open `AutoVoice.exe`. Keep the files together. The **Source code** archives are for developers.
 
-Requires Windows 10 or 11 x64 and microphone access. The runtime is included. The installer has no publisher signature. Check the download source and the SHA-256 file attached to the release.
+**Tested environment** · Windows 11 Pro x64 with microphone access. Windows 10 is untested. The .NET runtime is included.
+
+> [!IMPORTANT]
+> The installer has no digital publisher signature. Windows may show an unknown publisher warning. Download from the [official release](https://github.com/KissCallMe/AutoVoice/releases/latest) and check the hash before running setup. Keep Windows protections enabled.
+
+<details>
+<summary>How to check SHA-256 in PowerShell</summary>
+
+Also download the file ending in `-SHA256.txt`. Open PowerShell in your download folder and adjust the filename for your version.
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\AutoVoice-Setup-1.3.1-x64.exe
+```
+
+Compare all 64 characters with the line for the same file in the checksum document. Stop if they differ. A match checks integrity against the release and does not authenticate the publisher.
+
+</details>
 
 ## Set up LoL voice chat
 
@@ -34,6 +72,13 @@ Requires Windows 10 or 11 x64 and microphone access. The runtime is included. Th
 <img src="docs/screenshots/en-US-guide.png" width="740" alt="Portuguese LoL screenshot with Hotkeys marked 1 and the team binding marked 2" />
 
 **Use Disable or Ctrl + Alt + F10 to stop.** Disable before typing in chat. The focus filter cannot distinguish text boxes within a window.
+
+<details>
+<summary>View the home screen and settings</summary>
+
+<img src="docs/screenshots/en-US-home.png" width="335" alt="Push-to-talk key" /> <img src="docs/screenshots/en-US-options.png" width="335" alt="AutoVoice settings" />
+
+</details>
 
 ## Microphone settings
 
@@ -64,3 +109,5 @@ Audio stays in memory. The update request contacts GitHub without uploading audi
 [Report a bug or suggest a feature](https://github.com/KissCallMe/AutoVoice/issues/new/choose) · [Build and test](CONTRIBUTING.md) · [Support via PayPal or Pix](docs/SUPPORT.md)
 
 Original code is available under the [MIT license](LICENSE). Models, dependencies, trademarks and the game screenshot retain their respective rights. See [third-party notices](docs/AVISOS.txt).
+
+[Security and private reports](SECURITY.md) · [Full guide](docs/GUIDE.md#english--autovoice-131) · [Tests](TEST_REPORT.md)

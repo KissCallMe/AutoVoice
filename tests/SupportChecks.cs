@@ -76,6 +76,16 @@ public partial class Main {
             var saved=Settings.Load(Settings.PathName,out var warning);
             Check(saved.Language==code&&warning==null&&saved.Key==88&&saved.Delay==500,"persisted "+code);
             SupportChecks.Shot(this,Path.Combine(dir,code+"-options.png"));
+            var scrollbar=(System.Windows.Controls.Primitives.ScrollBar)Scroll.Template.FindName("PART_VerticalScrollBar",Scroll);
+            var track=(System.Windows.Controls.Primitives.Track)scrollbar.Template.FindName("PART_Track",scrollbar);
+            log.WriteLine($"bar width={scrollbar.ActualWidth}, thumb height={track.Thumb.ActualHeight}");Check(scrollbar.IsVisible&&track.Thumb.ActualHeight>0&&Math.Abs(scrollbar.ActualWidth-14)<=1,"scroll thumb "+code);
+            System.Windows.Controls.Primitives.ScrollBar.PageDownCommand.Execute(null,scrollbar);
+            await Task.Delay(160);
+            Check(Scroll.VerticalOffset>0&&scrollbar.Value>0,"page down "+code);
+            Scroll.ScrollToBottom();await Task.Delay(160);
+            Check(Scroll.VerticalOffset==Scroll.ScrollableHeight&&scrollbar.Value==scrollbar.Maximum,"reach last setting "+code);
+            Scroll.ScrollToTop();await Task.Delay(160);
+            Check(Scroll.VerticalOffset==0&&scrollbar.Value==0,"return to top "+code);
             Switch(false);await Task.Delay(180);
             Check(KeyFace.Text=="X"&&MatchHint.Text.Contains("LoL")&&MatchHint.Text.Contains(pt?"mesma tecla":"same key"),"home "+code);
             SupportChecks.Shot(this,Path.Combine(dir,code+"-home.png"));
