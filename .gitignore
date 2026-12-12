@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+.vs/
+.vscode/
+build/
+releases/
+artifacts/
+ensai*/
+tests/v*/
+tests/setup/
+preferencias.json*
+*.user
+*.log
+*.wav
+*.pfx
+*.key
+.env*

@@ -1,0 +1,13 @@
+AutoVoice • componentes de terceiros
+Silero VAD v6.2 (MIT) https://github.com/snakers4/silero-vad
+Modelo src/silero_vad/data/silero_vad.onnx. SHA-256 1A153A22F4509E292A94E67D6F9B85E8DEB25B4988682B7E174C65279D8788E3
+NAudio 2.2.1 e módulos (MIT) https://github.com/naudio/NAudio
+ONNX Runtime CPU e Managed 1.23.2 (MIT) https://github.com/microsoft/onnxruntime
+.NET 10, Windows Desktop e System.Numerics.Tensors (Microsoft) https://github.com/dotnet/runtime
+Consulte os textos de licença e avisos de terceiros nesta pasta.
+Microsoft Visual C++ Redistributable x64 • componentes de execução de propriedade da Microsoft, fornecidos com o aplicativo. Distribuição sujeita aos termos Microsoft Visual Studio Build Tools 2022 e à lista de arquivos redistribuíveis.
+https://visualstudio.microsoft.com/license-terms/vs2022-ga-diagnosticbuildtools/
+https://learn.microsoft.com/visualstudio/releases/2022/redistribution
+O guia exibe uma captura de tela fornecida pelo usuário como referência. League of Legends e sua interface pertencem aos respectivos titulares. Projeto independente, sem vínculo ou endosso da Riot Games.
+QRCoder 1.6.0 (MIT) https://github.com/codebude/QRCoder • licença incluída. Geração local de QR Code.
+AutoVoice • MIT. Instalador produzido com Inno Setup (Jordan Russell e Martijn Laan), https://jrsoftware.org/. A licença do aplicativo não substitui as licenças de terceiros.

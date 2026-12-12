@@ -1,0 +1,64 @@
+<Window x:Class="Voice.SupportWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="{DynamicResource SupportTitle}" Width="506" SizeToContent="Height" ResizeMode="NoResize" ShowInTaskbar="False" WindowStartupLocation="CenterOwner"
+ Background="#13131C" Foreground="White" FontSize="14" FontFamily="Segoe UI" Icon="voice.ico" UseLayoutRounding="True">
+ <Window.Resources>
+  <Style TargetType="Button">
+   <Setter Property="Background" Value="#333345"/><Setter Property="Foreground" Value="White"/><Setter Property="Padding" Value="10,11"/>
+   <Setter Property="Cursor" Value="Hand"/><Setter Property="FontWeight" Value="SemiBold"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Border x:Name="surface" Background="{TemplateBinding Background}" CornerRadius="10" Padding="{TemplateBinding Padding}"><ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/></Border>
+    <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="surface" Property="Opacity" Value=".83"/></Trigger>
+    <Trigger Property="IsPressed" Value="True"><Setter TargetName="surface" Property="Opacity" Value=".65"/></Trigger></ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+ </Window.Resources>
+ <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+  <StackPanel Margin="22,18,22,12">
+   <DockPanel>
+    <Border Background="#382747" CornerRadius="12" Width="42" Height="42" Margin="0,0,13,0">
+     <Path HorizontalAlignment="Center" VerticalAlignment="Center" Stretch="Uniform" Width="21" Fill="#DDB4FF" Data="M 8,14 L 1.6,7.7 C -2,2.5 4,-1 8,3 C 12,-1 18,2.5 14.4,7.7 Z"/>
+    </Border>
+    <TextBlock Text="{DynamicResource SupportTitle}" FontWeight="SemiBold" FontSize="23" VerticalAlignment="Center"/>
+   </DockPanel>
+   <TextBlock Text="{DynamicResource SupportIntro}" TextWrapping="Wrap" LineHeight="21" Margin="0,12,0,17" Foreground="#D1CCDE"/>
+   <Border Background="#22222F" CornerRadius="13" Padding="4">
+    <UniformGrid Columns="2" x:Name="Methods">
+     <Button x:Name="PixTab" Content="{DynamicResource PixHeading}"/>
+     <Button x:Name="PayTab" Content="{DynamicResource PayPalHeading}"/>
+    </UniformGrid>
+   </Border>
+   <StackPanel x:Name="PixPanel" Margin="0,12,0,0">
+    <TextBlock Text="{DynamicResource Scan}" TextAlignment="Center" FontSize="13" Foreground="#D1CCDE" TextWrapping="Wrap"/>
+    <Border Background="White" CornerRadius="14" Padding="4" Margin="0,11,0,12" HorizontalAlignment="Center">
+     <Image x:Name="Qr" AutomationProperties.Name="{DynamicResource QrLabel}" Width="244" Height="244" RenderOptions.BitmapScalingMode="NearestNeighbor" SnapsToDevicePixels="True"/>
+    </Border>
+    <Border Background="#20202D" CornerRadius="12" Padding="14,10">
+     <DockPanel>
+      <StackPanel DockPanel.Dock="Right"><TextBlock Text="{DynamicResource Bank}" FontSize="12" Foreground="#B8B4CC"/><TextBlock x:Name="BankName" FontWeight="SemiBold"/></StackPanel>
+      <StackPanel><TextBlock Text="{DynamicResource Recipient}" FontSize="12" Foreground="#B8B4CC"/><TextBlock x:Name="OwnerName" FontWeight="SemiBold"/></StackPanel>
+     </DockPanel>
+    </Border>
+    <TextBlock x:Name="PixKey" TextAlignment="Center" FontFamily="Consolas" FontSize="13" Foreground="#C4BFD7" Margin="0,10"/>
+    <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="4*"/><ColumnDefinition Width="5*"/></Grid.ColumnDefinitions>
+     <Button x:Name="CopyKeyButton" Content="{DynamicResource CopyKey}" Margin="0,0,8,0"/>
+     <Button Grid.Column="1" x:Name="CopyCodeButton" Background="#196B61" Content="{DynamicResource CopyCode}"/>
+    </Grid>
+   </StackPanel>
+   <StackPanel x:Name="PayPanel" Visibility="Collapsed" Margin="0,16,0,0">
+    <Border Background="#202535" CornerRadius="16" Padding="18,22">
+     <StackPanel>
+      <TextBlock Text="{DynamicResource PayPalIntro}" TextAlignment="Center" TextWrapping="Wrap" Margin="0,0,0,16" Foreground="#E1E9F9"/>
+      <Button x:Name="PayButton" Background="#FFC439" Foreground="#003087" Padding="22,13" FontSize="17" HorizontalAlignment="Center">
+       <StackPanel Orientation="Horizontal"><TextBlock Text="{DynamicResource PayPalText}" FontWeight="Bold" FontStyle="Italic"/><TextBlock Text="&#xE8A7;" FontFamily="Segoe MDL2 Assets" FontSize="14" VerticalAlignment="Center" Margin="10,0,0,0"/></StackPanel>
+      </Button>
+      <TextBlock Text="{DynamicResource Browser}" HorizontalAlignment="Center" FontSize="12" Foreground="#BCBED3" Margin="0,12,0,0"/>
+     </StackPanel>
+    </Border>
+   </StackPanel>
+   <DockPanel Margin="0,8,0,0">
+    <Button x:Name="Done" DockPanel.Dock="Right" IsCancel="True" Background="Transparent" Foreground="#C4BDDB" Padding="9,6" Content="{DynamicResource CloseText}"/>
+    <TextBlock x:Name="Feedback" TextWrapping="Wrap" VerticalAlignment="Center" FontSize="13" AutomationProperties.LiveSetting="Polite"/>
+   </DockPanel>
+  </StackPanel>
+ </ScrollViewer>
+</Window>
