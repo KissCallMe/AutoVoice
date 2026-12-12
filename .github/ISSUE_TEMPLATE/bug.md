@@ -1,6 +1,6 @@
 ---
 name: Problema / Bug report
-about: Algo nÃ£o funcionou como esperado / Something did not work
+about: Algo não funcionou como esperado / Something did not work
 title: "[Bug] "
 labels: bug
 ---
