@@ -22,7 +22,7 @@ function InvokeSetupCheck([string]$exe,[string]$options){
  $p=Start-Process -FilePath $exe -ArgumentList "/SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART $options" -WindowStyle Hidden -Wait -PassThru
  if($p.ExitCode -ne 0){throw "Exit $($p.ExitCode) $exe"}
 }
-$manifest=if(Test-Path releases/SHA256SUMS-1.2.txt){"releases/SHA256SUMS-$version.txt"}else{'releases/SHA256SUMS.txt'}
+$manifest=if(Test-Path "releases/SHA256SUMS-$version.txt"){"releases/SHA256SUMS-$version.txt"}else{'releases/SHA256SUMS.txt'}
 $inventory=Get-Content $manifest
 "SHA256 $((Get-FileHash $setup).Hash)"
 foreach($lang in @('ptbr','en')){
