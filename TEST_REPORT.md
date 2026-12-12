@@ -10,6 +10,12 @@
 
 Os ensaios de detecção dos dois executáveis do LoL e de seleção manual foram realizados na versão 1.2. O instalador 1.2 foi exercitado com e sem atalho em uma compilação de teste com identificador de sessão separado. A detecção de voz e o envio foram avaliados em receptor independente, fora de jogos. A validação não garante aceitação da entrada por aplicativos de terceiros.
 
+## Verificação após a publicação
+
+- A página [releases/latest](https://github.com/KissCallMe/AutoVoice/releases/latest) direcionou para a tag v1.3.0. A partir de uma consulta sem autenticação, o verificador reconheceu a versão atual e detectou a atualização ao simular uma versão anterior.
+- O teste baixou o instalador público pelo caminho usado pelo aplicativo. O arquivo coincidiu com o SHA-256 da compilação local. Execute os testes de atualização com o argumento adicional `live` e o hash esperado como segundo argumento para repetir a consulta enquanto esta versão for a mais recente.
+- O instalador 1.3.0 foi executado em diretório isolado. Os 300 arquivos conferiram com o manifesto. O atalho do menu Iniciar apontou para o destino correto. A desinstalação removeu o registro e o atalho de teste, mantendo um atalho preexistente da Área de Trabalho. A cópia interativa das preferências não foi exercitada no modo silencioso.
+
 ## Limites
 
 Sem teste em partida, validação do Vanguard, máquina com Windows 10 ou teste bancário. A detecção pode ultrapassar 100 ms em fala baixa, além do atraso próprio do chat. O foco não identifica campos de texto. Consulte [o guia](docs/GUIDE.md) e [como reproduzir os testes](CONTRIBUTING.md).

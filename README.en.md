@@ -4,7 +4,7 @@
 
 **Automatic push-to-talk for League of Legends and other Windows apps**
 
-[**Download AutoVoice for Windows x64**](https://github.com/KissCallMe/AutoVoice/releases/latest) · [Português do Brasil](README.md) · [Full guide](docs/GUIDE.md#english--autovoice-130) · [Issues](https://github.com/KissCallMe/AutoVoice/issues)
+[**Download AutoVoice for Windows x64**](https://github.com/KissCallMe/AutoVoice/releases/latest) · [Português do Brasil](README.md) · [Full guide](docs/GUIDE.md#english--autovoice-130) · [Issues](https://github.com/KissCallMe/AutoVoice/issues) · [Support via PayPal or Pix](docs/SUPPORT.md)
 
 <img src="docs/screenshots/en-US-home.png" width="335" alt="AutoVoice with X selected as the push-to-talk key" />&nbsp;&nbsp;<img src="docs/screenshots/en-US-options.png" width="335" alt="Microphone settings and LoL detection" />
 
